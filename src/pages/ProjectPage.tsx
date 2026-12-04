@@ -56,7 +56,7 @@ export default function ProjectPage() {
             Ops, algo deu errado
           </p>
 
-          <h1 className="text-3xl font-semibold tracking-tight text-[#181818] sm:text-5xl">
+          <h1 className="max-w-4xl text-3xl font-semibold tracking-tight text-[#181818] sm:text-5xl">
             Projeto não encontrado.
           </h1>
 
@@ -140,7 +140,7 @@ export default function ProjectPage() {
             </figure>
           )}
 
-          {/* GALERIA DE FOTOGRAFIAS */}
+          {/* GALERIA DE FOTOGRAFIAS - PROPORÇÃO ORIGINAL */}
           {project.images.map((src, index) => (
             <figure
               key={src}
@@ -150,18 +150,12 @@ export default function ProjectPage() {
                   : ''
               }`}
             >
-              <div
-                className={`overflow-hidden rounded-xl bg-[#F2EFE8] ${
-                  index === 0 && project.images.length > 2
-                    ? 'aspect-[16/9]'
-                    : 'aspect-[4/3]'
-                }`}
-              >
+              <div className="overflow-hidden rounded-xl">
                 <img
                   src={src}
                   alt={`${project.title} — imagem ${index + 1}`}
                   loading={index > 1 ? 'lazy' : 'eager'}
-                  className="h-full w-full object-cover"
+                  className="block h-auto w-full object-contain"
                 />
               </div>
 

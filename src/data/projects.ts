@@ -4,7 +4,7 @@ export type Project = {
   title: string;
   year: string;
   category: string;
-  filterCategory: 'Eventos' | 'Documentários' | 'Bastidores' | 'Outros';
+  filterCategory: 'Eventos' | 'Documentários' | 'Bastidores' | 'Outros' | 'Sessões';
   cover: string;
   description: string;
   images: string[];
@@ -112,6 +112,24 @@ export const projects: Project[] = [
       '/images/projetos/IMG_6991.JPG',
       '/images/projetos/IMG_7009.JPG',
       '/images/projetos/IMG_7078.JPG',
+    ],
+  },
+  {
+    slug: 'Sessao Fotografica Loja AnaModaFashion',
+    title: 'Fotos | Sessão Fotográfica - Loja AnaModaFashion',
+    year: '2026',
+    category: 'Moda, Fotografia',
+    filterCategory: 'Sessões',
+    cover: '/images/projetos/Mae 1.jpg',
+    description:
+      'Ensaio fotográfico de moda para a Ana Moda Fashion, explorando poses, composições e detalhes das peças em uma produção voltada à apresentação da coleção.',
+    images: [
+      '/images/projetos/Mae 1.jpg',
+      '/images/projetos/Mae 2.jpg',
+      '/images/projetos/Mae 3.jpg',
+      '/images/projetos/Mae 4.jpg',
+      '/images/projetos/Mae 5.jpg',
+      '/images/projetos/Mae 6.jpg',
     ],
   },
 ];
