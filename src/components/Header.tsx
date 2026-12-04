@@ -26,7 +26,7 @@ export default function Header() {
         <img
           src="/images/perfil/Logo-Kaiky(Icone).png"
           alt="KV. — Kaiky.visual"
-          className="h-11 w-11 object-contain sm:h-14 sm:w-14"
+          className="h-20 w-25 object-contain sm:h-40 sm:w-25"
         />
       </Link>
 
